@@ -288,15 +288,15 @@ REGION_DATAS_JSON = [
     {
         "name": "Trading Blueprints",
         "locations": [
-            "CookingStation1",
-            "SmartFabric",
-            "SofaColored",
-            "BedDoubleColored",
-            "Container3",
-            "Pod9xA",
-            "Pod9xB",
-            "Pod9xC",
-            "Drone2",
+            "BlueprintCookingStation",
+            "BlueprintSmartFabric",
+            "BlueprintSofaColored",
+            "BlueprintBedDoubleColored",
+            "BlueprintContainer3",
+            "BlueprintPod9xA",
+            "BlueprintPod9xB",
+            "BlueprintPod9xC",
+            "BlueprintDrone2",
             # Already present in Microchip Blueprints T0
             #"FountainBig",
             #"HologramGenerator"
